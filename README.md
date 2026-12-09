@@ -25,4 +25,4 @@
 
 <a href="https://github.com/chaitanya25-k">GitHub</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=chaitanya25-k">GitSkins</a></sub>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=chaitanya25-k"></a></sub>
